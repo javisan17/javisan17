@@ -1,4 +1,4 @@
-# Hi, I'm Javier Sánchez 👋
+### Hi, I'm Javier Sánchez 👋
 
 Biomedical Engineer working in Data Science and AI for Healthcare, based in Madrid.
 
