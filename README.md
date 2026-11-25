@@ -4,4 +4,4 @@ Biomedical Engineer working in Data Science and AI for Healthcare, based in Madr
 
 I build data-driven and AI solutions applied to health, particularly in machine learning, NLP, and generative AI.
 
-📫 [LinkedIn](https://www.linkedin.com/in/javisanmayoral/) · [Email](mailto:javisanmayoral@gmail.com)
+[https://www.linkedin.com/in/javisanmayoral/](https://www.linkedin.com/in/javisanmayoral/) · [javisanmayoral@gmail.com](mailto:javisanmayoral@gmail.com)
